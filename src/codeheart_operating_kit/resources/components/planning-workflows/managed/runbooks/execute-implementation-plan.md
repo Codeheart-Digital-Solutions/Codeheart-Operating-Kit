@@ -1,4 +1,4 @@
-Last updated: 2026-11-22T08:10:42Z (UTC)
+Last updated: 2026-12-08T11:24:16Z (UTC)
 
 # Execute Implementation Plan
 
@@ -185,12 +185,18 @@ plan/log change validates. Routine checkbox progress does not trigger a publicat
 
 ### Corrections And Replanning
 
-When a consequential planning assumption fails or successive fixes materially change the
-approach, the implementer and director each reconsider it. Would they choose it from the start
-with today's facts? Can they finish all remaining work, including recovery and cleanup, within
-the approved limits? Send the director the changed facts, effect on the plan and decision needed.
-The director revises the affected part within delegated authority. Hold that work and its
-dependents while the decision is pending. Continue independent authorized work.
+Continue ordinary debugging within the epic’s agreed approach and limits. When a consequential
+assumption fails, or a proposed correction would materially change the approach, add an ongoing
+operator or maintenance obligation, or take the combined fixes beyond the agreed limits, pause
+the affected work and its dependents before building the correction.
+
+Tell the director what changed, which part of the original outcome still needs to be delivered,
+and whether the problem comes from the chosen method. Identify the simplest supported alternative
+you found and the remaining work, operator time, recovery and cleanup each viable route would
+require. The director asks, **“Knowing this now, would we still choose this approach for the
+original outcome and its expected use?”** The director decides within delegated authority.
+Record the decision in the existing plan or execution log and amend the affected epic if its
+scope changes. Continue independent authorized work while the decision is pending.
 
 ## Runbook Change Execution
 
