@@ -1,5 +1,5 @@
 schema_version: 1
-version: 0.1.42
+version: 0.1.43
 compatibility:
   lock_schema_versions:
     - 1
@@ -20,9 +20,9 @@ compatibility:
     - check
 components:
   - id: planning-workflows
-    version: 0.1.42
+    version: 0.1.43
     manifest_path: components/planning-workflows/component.yaml
-    checksum_sha256: f0bb145b19018981d4f0cd7a6f6225755e887068c67dadd1ec3cf5e81db5cb80
+    checksum_sha256: a8d89696bb6cfcaaa19c7311046e200968cc725fe5f19f50e7767fcffcf745bf
     consumer_impact:
       - component addition
       - instruction-only change
@@ -73,10 +73,10 @@ components:
       - validator-only change
 profiles:
   - id: standard
-    version: 0.1.42
+    version: 0.1.43
     manifest_path: profiles/standard.yaml
-    checksum_sha256: a5aee5926de7036409745f10045477f6feb2fa5ca94512a5945172cbb1011d8c
-    graph_sha256: 06f56fabe93ac802b46da1ea893c0cb413f157e3eb287fae933a3f901f5f2f19
+    checksum_sha256: aa789a6b05082694cc0a32df531af8c6ef85cd202a760df151359105ca536cbb
+    graph_sha256: 6d2fc39b3b9c71b99ba8fed684557de432aaac53a82977ec0d39e94c816bf475
     components:
       - planning-workflows
       - agent-memory

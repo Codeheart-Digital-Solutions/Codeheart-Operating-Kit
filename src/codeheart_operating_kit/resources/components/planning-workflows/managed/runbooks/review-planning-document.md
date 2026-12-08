@@ -1,4 +1,4 @@
-Last updated: 2026-11-21T18:47:28Z (UTC)
+Last updated: 2026-12-08T11:24:16Z (UTC)
 
 # Review Planning Document
 
@@ -168,8 +168,10 @@ practices. Call out weak legacy patterns when they are copied without justificat
 For implementation docs, check whether:
 
 - epics are linear;
-- each epic has an outcome, scope, size, status, dependencies and acceptance criteria with
-  validation that covers the changed surface;
+- a fresh implementer can identify each epic’s deliverables, recognize completion and tell where
+  its responsibility ends. Flag an omitted exclusion when it could materially change what they
+  build or operate. Check that each epic has a size, status and dependencies, and that
+  validation covers the changed surface;
 - the strategy gives the implementer a usable approach, names binding paths or commands where
   they matter, and leaves ordinary files, functions, tests and debugging open;
 - a file tree, file list or checklist is present where needed to convey a material decision or

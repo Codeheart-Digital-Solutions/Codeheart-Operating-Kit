@@ -1,4 +1,4 @@
-Last updated: 2026-11-22T08:10:42Z (UTC)
+Last updated: 2026-12-08T11:24:16Z (UTC)
 
 # Draft Implementation Plan
 
@@ -432,11 +432,16 @@ Start with `3.0 Epic Map`, a table containing:
 - dependencies;
 - current epic status.
 
-For each epic state the outcome, scope, acceptance criteria, size and dependencies. Include
-critical-path notes, implementation notes and open questions where they matter to execution.
-A file list is useful when specific paths identify an interface, protected area or starting point.
-Include a task checklist when the plan needs to communicate required sequencing or work that
-must be tracked individually.
+**Scope.** For every epic, state what it will deliver and where its responsibility ends. A
+single sentence can cover both the outcome and the boundary.
+Include critical-path notes, implementation notes and open questions where they matter to
+execution. A file list can point the implementer to an existing interface or protected area.
+
+**Out of scope.** If a competent implementer could reasonably include adjacent work that has
+been excluded or deferred, name it here and briefly explain why. If proportionality drove the
+decision, identify the effort or obligation that outweighs the expected benefit. If the work
+belongs to a later epic or another owner, name that epic or owner, or link to the decision.
+Omit this heading when there is no plausible ambiguity.
 
 The epic outcome and acceptance criteria govern completion. The plan tracks epic status, and
 its sibling execution log records evidence, material deviations and any working list the
@@ -445,9 +450,11 @@ checkboxes. Record epic status once in the epic map or the epic itself.
 
 ## Checklist Rules
 
-When a checklist helps, use `- [ ]` for capability-sized actions or required checkpoints. Name
-the constraints and chosen approach and leave safe implementation choices open. During
-execution, check existing tasks only after they are done and validated.
+**Deliverables.** Normally use `- [ ]` for each distinct result or required checkpoint. One
+checkbox is enough for a single-result epic. State what will show that each result is complete.
+A checkbox that already expresses an acceptance criterion satisfies both purposes. Specify
+files, commands or sequence only where choosing differently would affect correctness, authority
+or safety. The implementer owns the working steps. Check a box once the result is validated.
 
 Do not let policy, scaffolds, schemas or tests substitute for the intended usable capability.
 Resolve safely checkable consequential facts during planning. For action-time uncertainty, name

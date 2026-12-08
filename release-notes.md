@@ -1,6 +1,23 @@
-Last updated: 2026-11-22T08:15:31Z (UTC)
+Last updated: 2026-12-08T11:28:23Z (UTC)
 
 # Codeheart Operating Kit Release Notes
+
+## v0.1.43 Release Notes
+
+Implementation plans now state each epic’s scope and explain exclusions that could change what
+the implementer builds or operates. Use a checkbox for each distinct deliverable or required
+checkpoint when drafting. A verifiable checkbox can also serve as its acceptance criterion.
+
+The execution guide keeps ordinary debugging with the implementer and describes when a growing
+correction needs a director decision. The planning review guide checks whether a fresh reader
+can identify the deliverables, recognize completion and locate the boundary of each epic.
+
+### Impact And Adoption
+
+This instruction-only patch updates three existing Planning Workflows runbooks. Existing plans
+can keep their current format. Upgrade through the supported `upgrade --version 0.1.43 --yes`
+command. The macOS universal and Windows x64 packs use the established unsigned, unnotarized
+internal/prototype distribution with HTTPS and SHA-256 verification.
 
 ## v0.1.42 Release Notes
 
