@@ -1,4 +1,4 @@
-Last updated: 2026-12-08T11:24:16Z (UTC)
+Last updated: 2026-12-08T20:30:57Z (UTC)
 
 # Draft Implementation Plan
 
@@ -432,16 +432,20 @@ Start with `3.0 Epic Map`, a table containing:
 - dependencies;
 - current epic status.
 
-**Scope.** For every epic, state what it will deliver and where its responsibility ends. A
-single sentence can cover both the outcome and the boundary.
+**Scope.** State what each epic delivers. Point to the deliverable or pass condition that shows
+the work is complete when it is already stated in the epic.
 Include critical-path notes, implementation notes and open questions where they matter to
 execution. A file list can point the implementer to an existing interface or protected area.
 
-**Out of scope.** If a competent implementer could reasonably include adjacent work that has
-been excluded or deferred, name it here and briefly explain why. If proportionality drove the
-decision, identify the effort or obligation that outweighs the expected benefit. If the work
-belongs to a later epic or another owner, name that epic or owner, or link to the decision.
-Omit this heading when there is no plausible ambiguity.
+**Out of scope.** Include this section in every epic. State where the epic’s responsibility ends.
+Name adjacent work or foreseeable expansions of the approach that an implementer could reasonably
+take on and that would require a separate decision. Briefly explain a consequential exclusion,
+including any ongoing operating or maintenance obligation that makes it disproportionate. Identify
+the later epic or owner when known. If a shared plan-level boundary applies, link to it and say how
+it applies here. For a straightforward epic, the handoff or stopping point is sufficient.
+
+If a series of fixes reveals a new obligation during execution, follow
+[Corrections and Replanning](execute-implementation-plan.md#corrections-and-replanning).
 
 The epic outcome and acceptance criteria govern completion. The plan tracks epic status, and
 its sibling execution log records evidence, material deviations and any working list the
@@ -556,6 +560,8 @@ Before finalizing the plan, verify:
 - consequential decisions are settled or explicitly blocked, and any binding paths or commands
   are concrete enough to apply;
 - every epic has a status, dependencies and verifiable acceptance criteria with a validation method;
+- a fresh implementer can tell from the epic what counts as done and recognize from its
+  **Out of scope** section when the proposed way of getting there would cross its boundary;
 - the plan covers intended feature capability or explicitly marks omitted capability areas;
 - no epic can be completed by delivering only policy, scaffolding, gates, schemas, stubs, or
   validation shells while intended capability remains unplanned;
