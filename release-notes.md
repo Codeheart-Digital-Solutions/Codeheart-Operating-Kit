@@ -1,6 +1,25 @@
-Last updated: 2026-12-08T11:28:23Z (UTC)
+Last updated: 2026-12-08T17:44:07Z (UTC)
 
 # Codeheart Operating Kit Release Notes
+
+## v0.1.44 Release Notes
+
+The Runbook Authoring Standard now walks authors through defining the outcome, gathering inputs
+and approvals, writing the procedure, and checking it from the operator’s perspective. It explains
+how to reuse existing authorization and what evidence permits recovery after an uncertain action.
+
+The fresh-operator test asks whether the operator can complete a supported case and verify its
+outcome within their authority. Specify an exact command or sequence when correctness, safety,
+or recovery depends on it. Where several techniques work, identify the operator’s choices and
+how to verify the result. Add a short linked outline when operators are likely to enter or
+resume a long runbook midway.
+
+### Impact And Adoption
+
+This instruction-only patch updates the existing Agent Interface reference. Existing runbooks
+can keep their format. Upgrade through the supported `upgrade --version 0.1.44 --yes` command.
+The macOS universal and Windows x64 packs use the established unsigned, unnotarized
+internal/prototype distribution with HTTPS and SHA-256 verification.
 
 ## v0.1.43 Release Notes
 
