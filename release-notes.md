@@ -1,6 +1,22 @@
-Last updated: 2026-12-08T17:44:07Z (UTC)
+Last updated: 2026-12-08T20:31:27Z (UTC)
 
 # Codeheart Operating Kit Release Notes
+
+## v0.1.45 Release Notes
+
+Implementation plan authors now include an **Out of scope** section in each epic. State the
+stopping point and identify foreseeable expansions of the approach that would require a
+separate decision. A simple handoff is sufficient for a straightforward epic. The drafting
+quality check and planning review both ask whether an implementer can recognize when a proposed
+method would cross the boundary. The drafting guide links to the existing execution rule for
+corrections and replanning.
+
+### Impact And Adoption
+
+This instruction-only patch updates two Planning Workflows runbooks. Existing plans retain their
+format. Upgrade through the supported `upgrade --version 0.1.45 --yes` command.
+The macOS universal and Windows x64 packs use the established unsigned, unnotarized
+internal/prototype distribution with HTTPS and SHA-256 verification.
 
 ## v0.1.44 Release Notes
 
