@@ -1,4 +1,4 @@
-Last updated: 2026-12-08T16:58:12Z (UTC)
+Last updated: 2026-12-08T17:43:22Z (UTC)
 
 # Runbook Authoring Standard
 
@@ -68,8 +68,8 @@ change in scope. [Procedure numbering and recovery](#procedure-numbering-and-rec
 
 ### 4.1 Walk through it as a fresh agent
 
-Start with only the inputs, access and references the runbook promises. Check that the operator
-can find the first action, follow the procedure and verify completion without inventing steps.
+Start with only the inputs, access and references the runbook promises. Find the first action
+and apply the [fresh-operator test](#fresh-operator-test).
 
 ### 4.2 Check recovery and handoff
 
@@ -175,7 +175,8 @@ decision or a required confirmation belongs to them.
 Number phase headings in multi-stage procedures when order, handoff or recovery depends on them.
 Number substeps such as `3.1 Submit the request` and `3.2 Verify the outcome` when an operator
 needs to refer back to a precise action. A short sequence can use one numbered list. Use plain
-bullets for inputs, observations and checks that can be read in any order.
+bullets for inputs, observations and checks that can be read in any order. Include a short linked
+outline when an operator is likely to enter or resume a long runbook midway.
 
 For a step that can leave a change partially applied or its outcome unknown, describe how the
 operator should act on the available evidence.
@@ -250,8 +251,12 @@ Required quality bar:
 - Define validation that proves the requested outcome, not only that commands ran.
 - Include rollback, retain, offboarding, or cleanup guidance when relevant.
 
-Use the fresh-agent test: if another agent can only restate what must be true but still has to
-invent commands, workflow, evidence, or validation, the runbook is not specific enough.
+### Fresh-operator test
+
+Can a fresh operator complete a supported case and verify the outcome using the stated inputs,
+within their authority, and knowing which decisions are theirs? Specify an exact command or
+sequence when correctness, safety, or recovery depends on it. Where several techniques are valid,
+state what the operator may choose and how to verify the result.
 
 ### Recipe-Bearing Runbooks
 
