@@ -1,4 +1,4 @@
-Last updated: 2026-12-08T16:43:10Z (UTC)
+Last updated: 2026-12-08T16:58:12Z (UTC)
 
 # Runbook Authoring Standard
 
@@ -8,6 +8,74 @@ This standard improves how agents use runbooks and how humans experience runbook
 does not require a mass retrofit of existing runbooks, and it does not turn every short maintainer
 checklist into a large template. Apply the parts that match the runbook audience, blast radius,
 repeatability, and ambiguity.
+
+Use the four phases below to draft the runbook. Give the finished runbook headings that describe
+the operator's work.
+
+## 1. Define the outcome
+
+### 1.1 Identify the audience
+
+Name who will carry out the procedure and who decides questions outside that operator's authority.
+Choose the [primary audience](#audience-classes) that fits that division of responsibility.
+
+### 1.2 Define observable success
+
+Describe the result the operator can verify. Put it in the [intention block](#compact-intention-block)
+so the operator knows what counts as completion.
+
+## 2. Before you start
+
+When user input or approval is expected, put a short **Before you start** section near the top
+of the finished runbook. It should let an operator with a complete assignment proceed directly.
+
+### 2.1 Resolve required inputs
+
+List the values needed for the first action and later steps, their accepted formats, and where
+the operator can find them. Read the assignment and relevant records before asking the user.
+
+### 2.2 Identify existing approvals
+
+State which target, actions and limits the assignment covers, including verification and
+documented recovery where authorized. Place any required later confirmation at the step where
+the decision can be made. [Authority reuse](#authority-reuse)
+
+### 2.3 Group open questions
+
+Give the operator one concise opening request for independent decisions that still belong to the
+user. Where one answer determines the next question, state that dependency. Skip the request
+when the inputs and authority are already clear.
+
+## 3. Write the procedure
+
+### 3.1 Describe the normal sequence
+
+Put actions in execution order and give the commands or other concrete instructions the operator
+needs. Number phases and substeps where sequence, recovery or handoff relies on them.
+
+### 3.2 Explain how to verify the result
+
+For each consequential change, say where to look and what observation confirms its effect.
+Connect the final check to the success condition from phase 1.
+
+### 3.3 Define when to recover, stop or ask
+
+Identify the evidence that permits a documented retry or resumption. If the outcome stays
+uncertain, say what to preserve and who owns the handoff. Identify who can authorize any proposed
+change in scope. [Procedure numbering and recovery](#procedure-numbering-and-recovery)
+
+## 4. Check the finished runbook
+
+### 4.1 Walk through it as a fresh agent
+
+Start with only the inputs, access and references the runbook promises. Check that the operator
+can find the first action, follow the procedure and verify completion without inventing steps.
+
+### 4.2 Check recovery and handoff
+
+Walk through any interruption the runbook claims to handle. Can the next operator identify the
+original action, its last confirmed state and the step to resume or the owner to contact?
+Use the [review checklist](#review-checklist) for the runbook's audience.
 
 ## Proportionate Detail And Necessity
 
