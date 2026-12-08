@@ -98,8 +98,9 @@ decisions to the commissioned acceptance owner; involve the user only outside th
 
 For an agent-led procedure, name the actions the assignment covers, including verification and
 documented recovery when authorized. Resolve any outstanding user decisions together before
-execution where possible. Seek a new user decision when a proposed action changes the authorized
-scope or a specific required decision remains reserved to the user.
+execution where possible. If a proposed action exceeds the assignment, stop before taking it
+and bring the decision to the owner authorized to expand the scope. Ask the user when that
+decision or a required confirmation belongs to them.
 
 ## Procedure Numbering And Recovery
 
