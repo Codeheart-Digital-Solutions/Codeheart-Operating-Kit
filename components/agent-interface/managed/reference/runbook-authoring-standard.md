@@ -1,4 +1,4 @@
-Last updated: 2026-09-07T22:41:52Z (UTC)
+Last updated: 2026-12-08T16:43:10Z (UTC)
 
 # Runbook Authoring Standard
 
@@ -66,15 +66,16 @@ Agent judgment boundary:
 <what the agent may adapt, and what it must not invent or bypass>
 
 Stop boundary:
-<when the agent must stop and ask before continuing>
+<when to stop further changes, what to preserve, and who owns the next decision>
 ```
 
 The intention block helps the agent handle edge cases. It does not replace concrete execution
 steps for risky, ambiguous, or external-state-changing work.
 
-For human-facing runbooks, the intent should describe the desired conversation behavior: guide the
-user step by step, avoid internal mechanics in the first turn, and ask only the next useful
-decision.
+For human-facing runbooks, describe how to guide the user through the decisions they own.
+Resolve inputs from the assignment and available records first. Group independent open questions
+up front. When one answer determines which question applies next, ask in sequence. A complete
+assignment can proceed immediately.
 
 For agent-facing runbooks, the intent should describe the desired execution behavior: use the
 named lane, inspect before writes, record evidence, validate results, and stop before inventing
@@ -95,6 +96,31 @@ approval reference or bypass a rejection. Prepare a concrete reviewable result b
 an uncovered decision, name the requirement and explain the missing authority. Return delegated
 decisions to the commissioned acceptance owner; involve the user only outside that mandate.
 
+For an agent-led procedure, name the actions the assignment covers, including verification and
+documented recovery when authorized. Resolve any outstanding user decisions together before
+execution where possible. If a proposed action exceeds the assignment, stop before taking it
+and bring the decision to the owner authorized to expand the scope. Ask the user when that
+decision or a required confirmation belongs to them.
+
+## Procedure Numbering And Recovery
+
+Number phase headings in multi-stage procedures when order, handoff or recovery depends on them.
+Number substeps such as `3.1 Submit the request` and `3.2 Verify the outcome` when an operator
+needs to refer back to a precise action. A short sequence can use one numbered list. Use plain
+bullets for inputs, observations and checks that can be read in any order.
+
+For a step that can leave a change partially applied or its outcome unknown, describe how the
+operator should act on the available evidence.
+
+- **Recover.** Explain how to find the original operation and check its actual state. Name the
+  evidence that permits monitoring, resuming at a particular step or safely retrying. A lost
+  reply alone is insufficient evidence for a retry.
+- **Stop further changes.** If authorized read-only checks cannot resolve the outcome, preserve
+  the affected state and hand the operation reference and last confirmed state to the named
+  recovery owner. Record which success checks remain outstanding.
+- **Ask for a decision.** Identify the proposed next action and who can authorize it. Ask the
+  user only when that decision belongs to them.
+
 ## Human-Facing Runbooks
 
 Human-facing runbooks must include a `User-Facing Flow` section or equivalent.
@@ -103,8 +129,8 @@ Required quality bar:
 
 - State the user's plain-language goal and expected outcome before technical detail.
 - Provide exact or near-exact wording for critical turns.
-- Ask one user-owned decision per turn by default.
-- Ask no more than two questions in one user-facing turn.
+- Group the independent decisions the user can answer now in a concise opening request.
+  Pace dependent or complex choices so each answer informs the next question.
 - Present visible choices when the option set is small.
 - Put the recommended default first when a safe default exists.
 - Keep internal file paths, local state, logs, and implementation mechanics out of first-turn copy.
@@ -124,8 +150,9 @@ Before asking for setup language in a human-facing or hybrid flow, check whether
 
 When a readable `language` value exists, continue the current flow in that language.
 
-When the file is absent, unreadable, or has no `language` value, ask once for language and continue
-the current flow in the selected language.
+When the file supplies no readable preference, use the language already established for this
+conversation. Ask once if the language is unresolved or the setup procedure requires an explicit
+selection.
 
 Do not expand this rule into a broad preference system inside a runbook. Broader preference
 handling belongs in separate Operating Kit guidance.
@@ -146,10 +173,11 @@ Required quality bar:
   before improvising install or repair guidance.
 - Provide an ordered procedure with concrete commands, API calls, document edits, or portal steps
   where applicable.
-- State approval gates before external-state-changing, destructive, sensitive, release, or
-  security-relevant actions.
+- For external-state-changing, destructive, sensitive, release or security-relevant actions,
+  identify the authorization that covers the step and any confirmation still required at execution.
 - Use visible-terminal handoff before any step that requires user-entered terminal input.
-- State stop conditions.
+- For a recoverable interruption, specify the evidence and authorized next step. For an unresolved
+  outcome, name the stop condition and recovery owner.
 - Define evidence and run-record requirements.
 - Define validation that proves the requested outcome, not only that commands ran.
 - Include rollback, retain, offboarding, or cleanup guidance when relevant.
@@ -292,14 +320,14 @@ Audience and intention:
 - The compact intention block is present and understandable.
 - The success condition is observable.
 - The judgment boundary says what the agent may adapt.
-- The stop boundary says when the agent must ask before continuing.
+- The stop boundary identifies when further changes stop and who owns recovery or a decision.
 
 Human-facing checks:
 
 - The user goal is clear before technical detail.
 - Critical user turns have exact or near-exact wording.
 - The first turn avoids internal mechanics.
-- Questions are paced for a nontechnical user.
+- Independent open questions are grouped up front. Dependent questions follow the answers they need.
 - Help text exists for hard-to-find values.
 - Approval requirements are explicit before controlled effects, existing sufficient authority is
   recognized, and fresh questions are limited to uncovered decisions or specific mandatory gates.
@@ -317,13 +345,15 @@ Agent-facing checks:
   route registry.
 - Route selection is separate from recipe execution.
 - Missing generic local tools route to the managed tooling-readiness runbook.
-- The ordered procedure is concrete enough for a fresh agent.
+- A fresh agent can follow the ordered procedure and locate the precise step cited for handoff
+  or recovery.
 - Recipe-bearing sections follow the operational recipe maturity reference.
 - Fragile, repeated, or evidence-bearing mechanics follow the runbook-to-script promotion
   standard.
 - Long inline implementations are replaced by reusable script asset invocations when a script
   exists.
-- Approval gates and stop conditions are explicit.
+- The agent can identify which steps existing approval covers, what evidence permits recovery,
+  when to stop further changes and which decisions require the user.
 - User-entered terminal prompts use visible-terminal handoff.
 - Evidence and validation prove the outcome.
 - Cleanup, retain, rollback, or offboarding is covered when relevant.
