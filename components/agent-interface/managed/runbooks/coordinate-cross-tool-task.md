@@ -1,4 +1,4 @@
-Last updated: 2026-11-01T16:25:44Z (UTC)
+Last updated: 2026-12-19T10:22:45Z (UTC)
 
 # Coordinate Cross-Tool Task
 
@@ -141,8 +141,10 @@ assignment can now be commissioned.
    alternatives. Confirm also that the installed Kit contains
    `.codeheart/kit/docs/agent-interface/scripts/forward-prepared-message.js`; the relay loads
    that exact file. Without it, keep the attempt's earlier commissioned route or upgrade first.
-4. Write the brief from the owning records. For an approved implementation plan, use the native
-   goal by default: open the brief with the supported `/goal <condition>` invocation for the
+4. Write the brief from the owning records. Apply the
+   [governing epic handoff](../reference/agent-task-coordination.md#governing-epic-at-handoff)
+   when preparing or updating an epic assignment. For an approved implementation plan, use the
+   native goal by default: open the brief with the supported `/goal <condition>` invocation for the
    current phase, aimed at a real handoff such as source review. Honor an explicit opt-out.
 5. Write the request JSON with every concrete value, a new `attempt_id`, the exact return chat,
    and `session.mode` `new`, or `resume` with the retained session for the same assignment.

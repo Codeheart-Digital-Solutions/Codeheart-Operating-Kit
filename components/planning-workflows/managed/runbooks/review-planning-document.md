@@ -1,4 +1,4 @@
-Last updated: 2026-12-08T20:30:57Z (UTC)
+Last updated: 2026-12-19T10:22:45Z (UTC)
 
 # Review Planning Document
 
@@ -168,11 +168,13 @@ practices. Call out weak legacy patterns when they are copied without justificat
 For implementation docs, check whether:
 
 - epics are linear;
-- a fresh implementer can tell from each epic what it delivers and what counts as done. Check
-  that its **Out of scope** section lets them recognize when the proposed way of getting there
-  would cross the epic’s boundary. Flag a missing section or a missing exclusion that could
-  materially change what they build or operate. Check that each epic has a size, status and
-  dependencies, and that validation covers the changed surface;
+- a fresh implementer can tell from the full epic what it delivers, what counts as done and
+  when a proposed method would cross its boundary. Check for **Out of scope** and **Constraints
+  and trade-offs** in each drafted or materially revised epic. Check that consequential
+  exclusions, hard limits, accepted disadvantages and preferences are clear, including the
+  concrete effect of any inherited decision. When a later acceptance test also gates entry, check
+  the governing basis for that timing. Check each epic's size, status, dependencies and
+  validation coverage;
 - the strategy gives the implementer a usable approach, names binding paths or commands where
   they matter, and leaves ordinary files, functions, tests and debugging open;
 - a file tree, file list or checklist is present where needed to convey a material decision or

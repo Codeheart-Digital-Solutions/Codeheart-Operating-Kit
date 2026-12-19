@@ -1,4 +1,4 @@
-Last updated: 2026-12-08T20:30:57Z (UTC)
+Last updated: 2026-12-19T10:22:45Z (UTC)
 
 # Draft Implementation Plan
 
@@ -402,9 +402,10 @@ State the finish line (reviewed branch, merged main, released product or adopted
 integrates, and whether merge/release/adoption/provider effects are included, delegated or reserved.
 
 At commissioning, check that the approved role and repository profile covers the planned local
-work. Identify any separately authorized external effects in the assignment. Follow
-[agent task coordination](../../agent-interface/reference/agent-task-coordination.md) for profile
-reuse, corrections and handoffs.
+work. Identify any separately authorized external effects in the assignment. Apply the
+[governing epic handoff](../../agent-interface/reference/agent-task-coordination.md#governing-epic-at-handoff)
+for everyone working on the epic. Use the same coordination reference for profile reuse and
+corrections.
 
 For repository adoption, name the intended default/integration branches and active worktrees;
 a working-copy pilot is partial unless that narrower finish line is explicit. Include final
@@ -432,10 +433,9 @@ Start with `3.0 Epic Map`, a table containing:
 - dependencies;
 - current epic status.
 
-**Scope.** State what each epic delivers. Point to the deliverable or pass condition that shows
-the work is complete when it is already stated in the epic.
-Include critical-path notes, implementation notes and open questions where they matter to
-execution. A file list can point the implementer to an existing interface or protected area.
+State the epic's **Objective** and what is **In scope**. The opening outcome can explain why
+the epic is needed. Point to the deliverable or pass condition when it already describes what
+the epic delivers.
 
 **Out of scope.** Include this section in every epic. State where the epic’s responsibility ends.
 Name adjacent work or foreseeable expansions of the approach that an implementer could reasonably
@@ -444,7 +444,19 @@ including any ongoing operating or maintenance obligation that makes it dispropo
 the later epic or owner when known. If a shared plan-level boundary applies, link to it and say how
 it applies here. For a straightforward epic, the handoff or stopping point is sufficient.
 
-If a series of fixes reveals a new obligation during execution, follow
+**Constraints and trade-offs.** Include this heading in every epic you draft or materially
+revise. State applicable hard limits, consciously accepted disadvantages and preferences. Cite
+inherited plan or Program decisions and explain how they affect this epic. Consider useful life,
+complexity, operator effort and staffing, maintenance, acceptable loss or downtime, verification
+effort and resources where they affect the choice. A simple epic may need only a sentence.
+Make clear which conditions must hold before work can start and which checks prove later
+acceptance, when that distinction affects what the team can do now.
+
+Add **Implementation** details where a consequential choice, dependency or open question needs
+them. A file list can point to an existing interface or protected area. State **Acceptance criteria**
+as verifiable deliverables or pass conditions.
+
+If a proposed control or a series of fixes crosses an agreed constraint or trade-off, follow
 [Corrections and Replanning](execute-implementation-plan.md#corrections-and-replanning).
 
 The epic outcome and acceptance criteria govern completion. The plan tracks epic status, and
@@ -560,8 +572,9 @@ Before finalizing the plan, verify:
 - consequential decisions are settled or explicitly blocked, and any binding paths or commands
   are concrete enough to apply;
 - every epic has a status, dependencies and verifiable acceptance criteria with a validation method;
-- a fresh implementer can tell from the epic what counts as done and recognize from its
-  **Out of scope** section when the proposed way of getting there would cross its boundary;
+- a fresh implementer can tell from the full epic what counts as done and when the proposed
+  method would cross its **Out of scope** or **Constraints and trade-offs** boundary. Each
+  drafted or materially revised epic explains any inherited limits that affect the work;
 - the plan covers intended feature capability or explicitly marks omitted capability areas;
 - no epic can be completed by delivering only policy, scaffolding, gates, schemas, stubs, or
   validation shells while intended capability remains unplanned;
