@@ -1,6 +1,26 @@
-Last updated: 2026-12-08T20:31:27Z (UTC)
+Last updated: 2026-12-19T10:33:43Z (UTC)
 
 # Codeheart Operating Kit Release Notes
+
+## v0.1.46 Release Notes
+
+New and materially revised epics include **Constraints and trade-offs**. Record the hard limits,
+accepted disadvantages and preferences that affect delivery, including the effect of inherited
+decisions. Where it affects when work can begin, distinguish entry conditions from later
+acceptance checks.
+
+Use the existing handoff to give everyone doing part of an epic its full current text and the
+applicable inherited decisions. This includes reviewers, independent operators and recovery
+owners. An exact accessible reference works when the recipient opens and reads it. Carry any
+material revision to affected participants before dependent work resumes.
+
+### Impact And Adoption
+
+This instruction-only patch updates managed Planning Workflows and Agent Interface guidance.
+Existing plans retain their format. Upgrade through the supported
+`upgrade --version 0.1.46 --yes` command. The macOS universal and Windows x64 packs use the
+established unsigned, unnotarized internal/prototype distribution with HTTPS and SHA-256
+verification.
 
 ## v0.1.45 Release Notes
 
