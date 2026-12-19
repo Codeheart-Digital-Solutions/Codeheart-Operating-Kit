@@ -1,4 +1,4 @@
-Last updated: 2026-12-08T11:24:16Z (UTC)
+Last updated: 2026-12-19T10:22:45Z (UTC)
 
 # Execute Implementation Plan
 
@@ -159,7 +159,9 @@ plan/log change validates. Routine checkbox progress does not trigger a publicat
 ## Execution Contract
 
 - Execute epics sequentially.
-- Treat each epic outcome as the authority for completion.
+- Apply the [governing epic handoff](../../agent-interface/reference/agent-task-coordination.md#governing-epic-at-handoff)
+  before choosing an approach. Use the full epic and applicable inherited decisions to establish
+  its permitted work, constraints, trade-offs and evidence for completion.
 - Use any existing checkbox tasks as execution aids.
 - Choose local design, files, functions, tests and debugging within the plan. Add necessary
   low-risk work to deliver the epic outcome.
@@ -185,18 +187,20 @@ plan/log change validates. Routine checkbox progress does not trigger a publicat
 
 ### Corrections And Replanning
 
-Continue ordinary debugging within the epic’s agreed approach and limits. When a consequential
-assumption fails, or a proposed correction would materially change the approach, add an ongoing
-operator or maintenance obligation, or take the combined fixes beyond the agreed limits, pause
-the affected work and its dependents before building the correction.
+Continue ordinary debugging within the epic’s agreed approach and limits. Pause the affected
+work and its dependents when a consequential assumption fails or when a proposed control or
+cumulative fixes would materially change the approach, impose a new operating or maintenance
+obligation, or cross an agreed constraint or trade-off.
 
 Tell the director what changed, which part of the original outcome still needs to be delivered,
 and whether the problem comes from the chosen method. Identify the simplest supported alternative
 you found and the remaining work, operator time, recovery and cleanup each viable route would
 require. The director asks, **“Knowing this now, would we still choose this approach for the
 original outcome and its expected use?”** The director decides within delegated authority.
-Record the decision in the existing plan or execution log and amend the affected epic if its
-scope changes. Continue independent authorized work while the decision is pending.
+Record the decision in the existing plan or execution log. The director amends the governing
+epic or owning shared decision when the agreed scope, constraints or trade-offs change. Give
+affected participants the revised epic and applicable context through the existing handoff
+before dependent work resumes. Continue independent authorized work while the decision is pending.
 
 ## Runbook Change Execution
 
@@ -326,8 +330,9 @@ Resolve new decisions outside the approved plan with the acceptance owner before
 
 For each epic:
 
-1. Restate the epic outcome in practical terms.
-2. Locate the affected area and identify the binding constraints and validation gates.
+1. Read the full current epic and applicable inherited decisions under the governing epic
+   handoff. Restate the outcome in practical terms.
+2. Locate the affected area and identify the constraints, accepted trade-offs and validation gates.
 3. Implement planned tasks, applying the Git action table in
    `../reference/planning-document-lifecycle.md` inside the loop: inspect relevant divergence at
    substantial starts/resumes, commit coherent progress, and publish useful checkpoints under
@@ -380,14 +385,13 @@ repeat a complete review. Forwarding another agent's verdict without examining t
 discharge primary review. Closely related epics may share the checkpoint when declared in the
 plan; keep them acceptance-pending until the review passes.
 
-Compare delivered behavior with the approved epic and any more specific decision in its governing
-handoff. Can the intended operator complete a valid case? Identify any missing capability and
-any material new condition on who can use the result or what they must do, such as needing
-another person, a new permission or an extra operating step.
+Compare delivered behavior with the approved epic and the decisions it inherits. Can the
+intended operator complete a valid case within the agreed limits and trade-offs? Identify any
+missing capability or material new condition, such as needing another person, a new permission
+or an extra operating step.
 
-When commissioning an acceptance review, give the reviewer the applicable epic and handoff
-requirements and point them to this section. A specialist reviewer can focus on the assigned
-question.
+Apply the governing epic handoff when commissioning acceptance or an independent exercise.
+Point the reviewer to this section. A specialist reviewer can focus on the assigned question.
 
 Add an independent reviewer when complexity or risk warrants it, when the commissioning agent took
 a substantive part in the implementation, or when the user, assignment or a binding repository
@@ -476,8 +480,8 @@ surface for divergence and evidence.
 
 When the plan and log conflict:
 
-- trust the implementation plan for current scope, lifecycle, epic status, acceptance criteria
-  and any existing checklist state;
+- trust the implementation plan for current scope, constraints and trade-offs, lifecycle, epic
+  status, acceptance criteria and any existing checklist state;
 - use the execution log to understand the evidence, material deviations and pending decisions
   or next actions;
 - correct the conflicting document before closing the epic or plan.

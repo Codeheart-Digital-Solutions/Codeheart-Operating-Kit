@@ -1,4 +1,4 @@
-Last updated: 2026-11-21T19:15:41Z (UTC)
+Last updated: 2026-12-19T10:22:45Z (UTC)
 
 # Agent Task Coordination
 
@@ -72,8 +72,9 @@ Use an assignment such as:
 
 ```text
 Deliver <coherent outcome> in <owning project/repository> on <branch> through <ordered epics>.
-Use <owning plan or Program section> and <relevant decisions> for the agreed approach, limits
-and acceptance evidence. Choose local design, tests and repairs within those decisions.
+Before choosing an approach, open and read <exact full current epic(s)> and <applicable
+plan or Program decisions>. Your role covers <assigned work within that scope>. Choose local
+design, tests and repairs within the agreed limits and trade-offs.
 Use the approved <role/repository profile> for covered work. The approved effects are
 <named Git and external effects>. Use <workspace>, with <owner> responsible for closure.
 The finish line is <reviewed branch / merged main / released and adopted product>.
@@ -87,6 +88,25 @@ Preserve the result and disclose failed message delivery. Do not add a watcher.
 
 Fill the placeholders with real authorized scope before commissioning. Do not copy the example as
 approval evidence. Keep consumer facts out of reusable public guidance.
+
+### Governing Epic At Handoff
+
+Use the existing assignment or handoff to give each participant the full current epic and
+applicable inherited plan or Program decisions. This applies to downstream implementers, corrections,
+reviewers, independent operators and recovery owners. Give them the complete approved text or an
+accessible reference to the exact revision and section. The recipient reads the full epic and
+applicable decisions before choosing an approach. A summary, a task list or an unopened link
+leaves this step incomplete. When a reference is inaccessible, provide the full approved text
+through an authorized surface.
+
+On reassignment or resumption after a material change, give affected participants the current epic
+and governing context before dependent work proceeds. Role instructions may narrow the participant's
+duties within the epic. If they would expand scope or override an accepted trade-off, return the
+decision to the responsible director to settle in the governing source within their authority.
+Preserve existing access
+and independence boundaries when providing context. Give an independent reviewer or operator the
+governing requirements and the inputs permitted for their role. If the full governing context
+cannot be shared within those boundaries, return the affected assignment to its director.
 
 ## Assignment Workspaces
 
