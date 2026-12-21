@@ -1,4 +1,4 @@
-Last updated: 2026-12-19T10:22:45Z (UTC)
+Last updated: 2026-12-21T15:46:13Z (UTC)
 
 # Execute Implementation Plan
 
@@ -164,7 +164,8 @@ plan/log change validates. Routine checkbox progress does not trigger a publicat
   its permitted work, constraints, trade-offs and evidence for completion.
 - Use any existing checkbox tasks as execution aids.
 - Choose local design, files, functions, tests and debugging within the plan. Add necessary
-  low-risk work to deliver the epic outcome.
+  low-risk work to deliver the epic outcome. You may substitute a simpler method within those
+  choices. Return material changes under [Corrections and Replanning](#corrections-and-replanning).
 - Before building a method that changes who can operate or materially adds to what the operator
   must do in normal use or recovery, check its basis in the epic, governing handoff or binding
   requirement. If the added obligation has no existing basis, return the choice to the director
@@ -193,12 +194,15 @@ cumulative fixes would materially change the approach, impose a new operating or
 obligation, or cross an agreed constraint or trade-off.
 
 Tell the director what changed, which part of the original outcome still needs to be delivered,
-and whether the problem comes from the chosen method. Identify the simplest supported alternative
-you found and the remaining work, operator time, recovery and cleanup each viable route would
-require. The director asks, **“Knowing this now, would we still choose this approach for the
+and whether the problem comes from the chosen method. Compare extending it with the simplest
+supported way to achieve the original outcome. Weigh each option’s remaining work and the
+combined burden of all fixes, including operator time, maintenance, recovery and cleanup.
+The director makes the same comparison before assigning a consequential correction of their
+own and asks, **“Knowing this now, would we still choose this approach for the
 original outcome and its expected use?”** The director decides within delegated authority.
-Record the decision in the existing plan or execution log. The director amends the governing
-epic or owning shared decision when the agreed scope, constraints or trade-offs change. Give
+
+Record the decision and reason once in the existing plan or execution log. The director amends
+the governing epic or owning shared decision when scope, constraints or trade-offs change. Give
 affected participants the revised epic and applicable context through the existing handoff
 before dependent work resumes. Continue independent authorized work while the decision is pending.
 
@@ -388,7 +392,8 @@ plan; keep them acceptance-pending until the review passes.
 Compare delivered behavior with the approved epic and the decisions it inherits. Can the
 intended operator complete a valid case within the agreed limits and trade-offs? Identify any
 missing capability or material new condition, such as needing another person, a new permission
-or an extra operating step.
+or an extra operating step. Judge authorized alternatives by the same outcome and binding
+constraints.
 
 Apply the governing epic handoff when commissioning acceptance or an independent exercise.
 Point the reviewer to this section. A specialist reviewer can focus on the assigned question.

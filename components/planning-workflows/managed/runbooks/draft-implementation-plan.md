@@ -1,4 +1,4 @@
-Last updated: 2026-12-19T10:22:45Z (UTC)
+Last updated: 2026-12-21T15:46:13Z (UTC)
 
 # Draft Implementation Plan
 
@@ -363,9 +363,12 @@ Record open questions as `OQ-<n>` entries. Each open question must include:
 - what decision the question unlocks;
 - recommended default when a safe default exists.
 
-Make consequential strategy decisions before dependent task drafting. Explain the problem,
-simplest adequate solution, rationale and serious alternatives. Discuss future change only when
-credible pressure affects the decision; do not invent a fixed forecast for every choice.
+Settle consequential choices before drafting dependent tasks. Check during planning whether an
+existing supported capability can meet the original outcome within the agreed limits. Resolve
+what you can safely verify. Explain the simplest adequate approach and serious alternatives.
+Before adding machinery, give evidence of the gap in the simplest supported option and
+explain why the added effort is [proportionate](../README.md#proportionate-approach). Weigh
+future use only when credible demand affects the choice.
 
 If no safe choice exists, keep the question as `BLOCKER: yes` and draft only blocker-resolution
 tasks for affected epics.
@@ -452,9 +455,14 @@ effort and resources where they affect the choice. A simple epic may need only a
 Make clear which conditions must hold before work can start and which checks prove later
 acceptance, when that distinction affects what the team can do now.
 
-Add **Implementation** details where a consequential choice, dependency or open question needs
-them. A file list can point to an existing interface or protected area. State **Acceptance criteria**
-as verifiable deliverables or pass conditions.
+**Implementation.** In each new or materially revised epic, state the proposed approach and
+why it fits. A sentence may suffice. Link shared decisions and explain their effect here.
+For blocked work, describe only how to resolve the blocker.
+
+A proposed method is replaceable. To require it, cite the governing requirement or a recorded
+decision by the responsible director within their authority and explain why it binds.
+Write **Acceptance criteria** as observable results that verify the outcome and binding
+constraints. A simpler method that meets both remains eligible.
 
 If a proposed control or a series of fixes crosses an agreed constraint or trade-off, follow
 [Corrections and Replanning](execute-implementation-plan.md#corrections-and-replanning).
@@ -468,9 +476,12 @@ checkboxes. Record epic status once in the epic map or the epic itself.
 
 **Deliverables.** Normally use `- [ ]` for each distinct result or required checkpoint. One
 checkbox is enough for a single-result epic. State what will show that each result is complete.
-A checkbox that already expresses an acceptance criterion satisfies both purposes. Specify
-files, commands or sequence only where choosing differently would affect correctness, authority
-or safety. The implementer owns the working steps. Check a box once the result is validated.
+A checkbox that already expresses an acceptance criterion satisfies both purposes.
+
+Use concrete tasks where they clarify delivery or dependencies. Explain any required order.
+A file list can identify an interface or protected area. Specify exact files, commands or
+sequence only where choosing differently would affect correctness, authority or safety.
+The implementer owns the working steps. Check a box once the result is validated.
 
 Do not let policy, scaffolds, schemas or tests substitute for the intended usable capability.
 Resolve safely checkable consequential facts during planning. For action-time uncertainty, name
@@ -574,7 +585,8 @@ Before finalizing the plan, verify:
 - every epic has a status, dependencies and verifiable acceptance criteria with a validation method;
 - a fresh implementer can tell from the full epic what counts as done and when the proposed
   method would cross its **Out of scope** or **Constraints and trade-offs** boundary. Each
-  drafted or materially revised epic explains any inherited limits that affect the work;
+  new or materially revised epic explains its approach, rationale, binding choices and the
+  effect of inherited limits.
 - the plan covers intended feature capability or explicitly marks omitted capability areas;
 - no epic can be completed by delivering only policy, scaffolding, gates, schemas, stubs, or
   validation shells while intended capability remains unplanned;
