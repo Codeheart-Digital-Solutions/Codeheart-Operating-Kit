@@ -1,4 +1,4 @@
-Last updated: 2026-12-19T10:22:45Z (UTC)
+Last updated: 2026-12-21T15:46:13Z (UTC)
 
 # Agent Task Coordination
 
@@ -42,6 +42,15 @@ assignment. Keep private locators in the proper audience's records.
   action-time inputs and gates still required;
 - explicit report-back instruction and the commissioning task's execution locator.
 
+Before assigning work on an epic, including corrections, apply the
+[strategy guidance](../../planning-workflows/runbooks/draft-implementation-plan.md#section-2---strategy)
+to consequential choices, including the director’s own proposal. Would a simpler way to
+achieve the original epic’s outcome within its binding constraints remain eligible under this
+assignment? If the assignment excludes it, explain which governing requirement or authorized
+architectural decision justifies that exclusion. A narrower brief cannot make a preference
+mandatory. Before requiring a method, cite the governing requirement or the responsible
+director’s authorized decision and rationale in the plan or execution log.
+
 Before building a method that changes who can operate or adds a condition for proceeding
 beyond the agreed acceptance criteria, cite the applicable requirement or return the choice
 to the director. The implementer chooses ordinary tests of existing criteria.
@@ -74,7 +83,8 @@ Use an assignment such as:
 Deliver <coherent outcome> in <owning project/repository> on <branch> through <ordered epics>.
 Before choosing an approach, open and read <exact full current epic(s)> and <applicable
 plan or Program decisions>. Your role covers <assigned work within that scope>. Choose local
-design, tests and repairs within the agreed limits and trade-offs.
+design, tests and repairs within the agreed limits and trade-offs. You may vary the proposed
+method within your authority. Return material changes to the director before affected work proceeds.
 Use the approved <role/repository profile> for covered work. The approved effects are
 <named Git and external effects>. Use <workspace>, with <owner> responsible for closure.
 The finish line is <reviewed branch / merged main / released and adopted product>.

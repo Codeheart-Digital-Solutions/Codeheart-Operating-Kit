@@ -1,4 +1,4 @@
-Last updated: 2026-12-19T10:22:45Z (UTC)
+Last updated: 2026-12-21T15:46:13Z (UTC)
 
 # Review Planning Document
 
@@ -175,8 +175,13 @@ For implementation docs, check whether:
   concrete effect of any inherited decision. When a later acceptance test also gates entry, check
   the governing basis for that timing. Check each epic's size, status, dependencies and
   validation coverage;
-- the strategy gives the implementer a usable approach, names binding paths or commands where
-  they matter, and leaves ordinary files, functions, tests and debugging open;
+- each new or materially revised epic explains its approach and rationale. For blocked work,
+  assess the proposed resolution. For new machinery, check whether a demonstrated gap in
+  existing capabilities warrants the added effort.
+- acceptance allows simpler methods that meet the outcome and binding constraints. Challenge
+  any required method without a governing requirement or a recorded decision within authority.
+  Keep binding paths, commands and sequencing explicit. Leave ordinary files, functions, tests
+  and debugging to the implementer.
 - a file tree, file list or checklist is present where needed to convey a material decision or
   required sequence. Existing formats remain usable;
 - release or migration authority is explicit;
