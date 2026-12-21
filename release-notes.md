@@ -1,6 +1,25 @@
-Last updated: 2026-12-19T10:33:43Z (UTC)
+Last updated: 2026-12-21T15:56:01Z (UTC)
 
 # Codeheart Operating Kit Release Notes
+
+## v0.1.47 Release Notes
+
+For each new or materially revised epic, explain the proposed approach and why it fits.
+Check what supported capabilities can already do. Before adding machinery, show the gap
+and weigh the full effort against the intended outcome. A sentence may cover a simple
+choice. Use concrete tasks where they clarify delivery or dependencies.
+
+At handoff and during corrections, consider whether a simpler method could still meet
+the original epic’s outcome and binding constraints. Explain any requirement or authorized
+architectural decision that rules it out. Keep ordinary engineering choices with the
+implementer and return material changes to the director.
+
+### Impact And Adoption
+
+This instruction-only patch updates Planning Workflows and Agent Interface guidance.
+Existing plans need no conversion. Upgrade with `upgrade --version 0.1.47 --yes`.
+The macOS universal and Windows x64 packs retain the unsigned, unnotarized
+internal/prototype distribution boundary with HTTPS and SHA-256 verification.
 
 ## v0.1.46 Release Notes
 

@@ -1,5 +1,5 @@
 schema_version: 1
-version: 0.1.46
+version: 0.1.47
 compatibility:
   lock_schema_versions:
     - 1
@@ -20,9 +20,9 @@ compatibility:
     - check
 components:
   - id: planning-workflows
-    version: 0.1.46
+    version: 0.1.47
     manifest_path: components/planning-workflows/component.yaml
-    checksum_sha256: 45d2e35b09ac773fa7f4969c4dea22f33c743918d61c3b99d67681bd8350ea65
+    checksum_sha256: e7b5afef4fa7b9e394e359a8c37131639a0e616b0a24379d931caa6af3c212e7
     consumer_impact:
       - component addition
       - instruction-only change
@@ -39,9 +39,9 @@ components:
       - instruction-only change
       - backwards-compatible scaffold addition
   - id: agent-interface
-    version: 0.1.46
+    version: 0.1.47
     manifest_path: components/agent-interface/component.yaml
-    checksum_sha256: 3fb40433fb69298fa674d61dda5f580ac85cded76f35349f494db7a92238f6d1
+    checksum_sha256: a729690aca323323d3cd6817aeb6a7075c420e5288f4a935367af89534b27ed2
     consumer_impact:
       - component addition
       - instruction-only change
@@ -73,10 +73,10 @@ components:
       - validator-only change
 profiles:
   - id: standard
-    version: 0.1.46
+    version: 0.1.47
     manifest_path: profiles/standard.yaml
-    checksum_sha256: cc706ef672811b8d20fcf900bd796593b507785e37d7e4f9d5b7f479fd5922af
-    graph_sha256: 607a8714c4083d333884b2c4fcbdc8369a6fec47ed5f2e4a9f3a553efb8c56a3
+    checksum_sha256: 1dee159dfd129800bb5ae482fec9bf016f33afed763693e07037905062c3ef7a
+    graph_sha256: 04b7d913c36be2760709bc275045c214dec661087c590e16fee8e6466ac8012d
     components:
       - planning-workflows
       - agent-memory
