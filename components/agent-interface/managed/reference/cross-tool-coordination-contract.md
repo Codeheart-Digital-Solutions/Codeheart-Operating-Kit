@@ -1,4 +1,4 @@
-Last updated: 2026-11-21T10:38:35Z (UTC)
+Last updated: 2026-12-23T23:10:21Z (UTC)
 
 # Cross-Tool Coordination Contract
 
@@ -14,9 +14,9 @@ remain in `agent-task-coordination.md`. Nothing here is needed for ordinary curr
 | Substantive agent (advisor, implementer, independent reviewer) | The commissioned question or work, its own questions, blockers and final reply. | Treat relayed text as new human authority or widen its assignment. |
 | Relay or temporary transport worker | Passing the prepared request path to the helper, waiting on that process, then running the installed forwarder with the helper outcome and reporting its result. | Research, summarize, interpret, answer, accept, choose defaults, retype message arguments, retry or start follow-on work. |
 
-A separate independent reviewer is commissioned only when complexity, risk, the coordinator's
-own implementation involvement or a binding gate warrants it; the coordinator still reviews the
-work itself and decides acceptance. Independence comes from contribution and assessment, not
+Use the [additional review rule](agent-task-coordination.md#verification-and-additional-review).
+The coordinator still reviews the work itself and decides acceptance.
+Independence comes from contribution and assessment, not
 from session freshness. Reuse an
 advisor or implementer session while it remains useful; a relay is replaceable without replacing
 the substantive session. Session IDs locate execution; they are not role identities.

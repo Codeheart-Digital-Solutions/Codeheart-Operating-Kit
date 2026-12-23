@@ -1,4 +1,4 @@
-Last updated: 2026-12-21T15:46:13Z (UTC)
+Last updated: 2026-12-23T23:10:21Z (UTC)
 
 # Agent Task Coordination
 
@@ -251,18 +251,40 @@ changes on substantial starts/resumes. Follow
 publication and accepted PR integration; a published draft remains independent of execution
 authority. Do not create a review or approval layer per commit.
 
+### Verification And Additional Review
+
 The commissioning agent is the primary reviewer and owns acceptance. At the planned meaningful
 checkpoint, combining related epics when declared, it examines the delivered work against the
 intended outcome, scope and validation evidence, in proportion to risk. It may rely on competent
 existing evidence and targeted checks. Forwarding another agent's verdict without examining the
-work is not a review. It adds an independent reviewer when complexity or risk warrants it, when
-it took a substantive part in the implementation, or when the user, assignment or a binding gate
-requires it; another full review is not automatic. Checking one's own implementation is
-self-review, never independent review. The commissioning agent assesses any additional findings
-itself. Review is tool-neutral: a Codex director can review a Claude implementer's work directly,
-and same-tool work is equally valid, with no extra account, model, relay or chat. Keep reviewers
-the user selected and binding gates. The same reviewers follow corrections; broader review needs
-a material change, independence issue, limitation or unresolved concern. Retain applicable validation through corrections and interruptions and rerun
+work is not a review. The commissioning agent assesses any additional findings itself.
+
+An automated check can provide independent evidence by observing the actual result separately
+from the request. Once the agreed checks and required reviews for a step pass, proceed within
+scope. Investigate differences only until you can tell whether they affect the outcome,
+authority or agreed limits. Pause affected work if required evidence is missing or material
+effects remain uncertain.
+
+Keep all reviewers and independence requirements set by the user, assignment or a binding gate.
+Obtain independent review if the commissioning agent took a substantive part in writing the
+document or implementing the change under review. Checking one's own implementation is
+self-review, never independent review.
+
+**Discretionary review.** Prefer the simplest existing check that can reliably resolve the
+question. Request an additional reviewer only when that check leaves a material uncertainty
+that the reviewer can resolve.
+
+Be able to explain in one sentence what specifically could go wrong, what the agreed checks
+leave open and what another reviewer could establish. This is a judgment test requiring no
+new form, reporting step or approval. Limit that review to the open question. Reuse valid
+evidence and stop rechecking once the question is settled.
+
+Review is tool-neutral. For example, a Codex director can review a Claude implementer's work
+directly, and same-tool work is equally valid, with no extra account, model, relay or chat.
+Keep the same reviewers for corrections. Apply the same rule before broadening a review for
+a material change, independence issue, limitation or unresolved concern.
+
+Retain applicable validation through corrections and interruptions and rerun
 invalidated checks, with full coverage at the required coherent candidate boundary. Choose PR boundaries around usable accepted outcomes: update one coherent PR or integrate several
 independent outcomes during a longer plan. Do not create a task, release or PR per checklist item.
 Integrate ready work under covered authority and passing gates, or record a concrete reason,
@@ -270,8 +292,7 @@ owner and next resolving event in the existing record. When the
 assignment requires director acceptance, report the coherent result to that director and hand off
 for review. Do independent preparation that does not depend on the decision. Continue dependent
 work when acceptance arrives. The director can request in-scope corrections and authorize the next
-epic within its delegated mandate. Escalate only a decision outside that mandate or a binding gate
-that genuinely requires the user's intervention.
+epic within its delegated mandate.
 
 When an additional reviewer reports on consequential work, the coordinator reads the original
 response and reports its locator,
@@ -281,6 +302,22 @@ discovery, planning or discussion, report before incorporating findings and wait
 unless an explicit delegation covers the correction cycle; see
 `../../planning-workflows/runbooks/review-planning-document.md`. Routine review corrections during
 authorized implementation stay within the existing grant.
+
+### Delegated Decisions And Escalation
+
+Agree the outcome, scope, limits, recovery options and reserved decisions once. The assigned
+owner decides and acts within those bounds. The commissioning agent leaves delegated decisions
+with that owner. Clarify recurring ambiguity at its source.
+
+A surprise, failed check, request for advice or safety stop does not by itself require higher
+approval. Respect required stops, reconcile or recover within authority and continue unaffected
+authorized work. Report blockers as required. Contain urgent threats within authority and send
+required incident notifications immediately.
+
+Escalate only when a decision exceeds the mandate, a required approval is outstanding or
+authorized recovery cannot resolve a material risk. Escalate before protection lapses. In the
+existing message to the authorized decision-maker, identify the decision, the boundary and
+your recommendation.
 
 ## Continue Through Handoffs
 

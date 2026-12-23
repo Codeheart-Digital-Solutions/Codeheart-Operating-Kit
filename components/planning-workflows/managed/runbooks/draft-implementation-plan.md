@@ -1,4 +1,4 @@
-Last updated: 2026-12-21T15:46:13Z (UTC)
+Last updated: 2026-12-23T23:10:21Z (UTC)
 
 # Draft Implementation Plan
 
@@ -120,9 +120,9 @@ achieve the original outcome, knowing all remaining work, operator time, recover
 
 Plan cheap affected checks during iteration and broader validation on a coherent candidate.
 Plan the commissioning agent's primary review at meaningful checkpoints, combining tightly
-related epics when useful. Add an independent reviewer where complexity, risk, the commissioning
-agent's own authorship or a binding gate warrants it, and keep the same reviewers for focused
-correction follow-up. Required owner and release gates remain.
+related epics when useful. Identify required fresh checks and independent reviews up front
+where they affect the approach. Apply the [additional review rule](../../agent-interface/reference/agent-task-coordination.md#verification-and-additional-review)
+and keep the same reviewers for focused follow-up. Required owner and release gates remain.
 
 ## Feature Capability Coverage
 

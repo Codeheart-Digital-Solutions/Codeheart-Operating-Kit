@@ -1,4 +1,4 @@
-Last updated: 2026-12-19T10:22:45Z (UTC)
+Last updated: 2026-12-23T23:10:21Z (UTC)
 
 # Coordinate Cross-Tool Task
 
@@ -216,16 +216,15 @@ the result.
    `attempt.json`. Check status, actual session, exit and permission denials.
 2. `response_captured` means a reply exists. It is not acceptance. You are the primary reviewer:
    examine the delivered work and evidence against the intended outcome and scope, and verify
-   consequential claims; do not re-run the whole investigation. Commission an additional
-   independent reviewer only when complexity, risk, your own implementation involvement or a
-   binding gate warrants it, and still assess its findings yourself.
+   consequential claims. Use the [additional review rule](../reference/agent-task-coordination.md#verification-and-additional-review)
+   and assess any findings yourself without repeating the investigation.
 3. For a consequential review, report to the user the original locator, core findings and their
    significance, your own assessment including disagreement, recommended disposition and residual
    uncertainty. During discovery, planning or discussion, report before amending and follow
    `../../planning-workflows/runbooks/review-planning-document.md`.
-4. For a question, answer from the owning decision or ask the user when it exceeds your mandate,
-   then resume the same session with a new attempt. During authorized implementation, routine
-   corrections continue under the existing grant; material changes return to the owner.
+4. Answer within your mandate or refer the question to the [authorized owner](../reference/agent-task-coordination.md#delegated-decisions-and-escalation).
+   Once answered, resume the same session with a new attempt. During authorized implementation,
+   routine corrections stay within the existing grant. Return material changes to the owner.
 5. For active implementation, continue from assessment to the next authorized action: send
    consolidated corrections, accept and commission the next phase, or report a concrete blocker.
    A progress summary does not discharge that responsibility. Apply "Continue Through Handoffs"

@@ -1,4 +1,4 @@
-Last updated: 2026-12-08T17:43:22Z (UTC)
+Last updated: 2026-12-23T23:10:21Z (UTC)
 
 # Runbook Authoring Standard
 
@@ -55,8 +55,9 @@ needs. Number phases and substeps where sequence, recovery or handoff relies on 
 
 ### 3.2 Explain how to verify the result
 
-For each consequential change, say where to look and what observation confirms its effect.
-Connect the final check to the success condition from phase 1.
+For each consequential change, say where to look and what observation is enough to proceed.
+Flag any required fresh check or separate reviewer up front. Connect the final check to the
+success condition from phase 1.
 
 ### 3.3 Define when to recover, stop or ask
 
@@ -161,8 +162,9 @@ A generic instruction to ask before an effect must not become a repeated questio
 request or valid earlier authorization already covers it. Specific exact-effect approvals, fresh
 confirmations, signing/audience rules and binding tool controls remain applicable. Never invent an
 approval reference or bypass a rejection. Prepare a concrete reviewable result before requesting
-an uncovered decision, name the requirement and explain the missing authority. Return delegated
-decisions to the commissioned acceptance owner; involve the user only outside that mandate.
+an uncovered decision, name the requirement and explain the missing authority. Leave
+[delegated decisions](agent-task-coordination.md#delegated-decisions-and-escalation)
+with their assigned owner.
 
 For an agent-led procedure, name the actions the assignment covers, including verification and
 documented recovery when authorized. Resolve any outstanding user decisions together before

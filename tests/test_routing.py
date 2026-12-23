@@ -399,6 +399,20 @@ def test_cross_tool_coordination_routes_are_installed_and_optional(tmp_path):
     assert "scripts/forward-prepared-message.js" in codex
     contract = (kit / "agent-interface/reference/cross-tool-coordination-contract.md").read_text(encoding="utf-8")
     assert "<!-- forwarder-loader -->" in contract
+    # Check the links where operators read them, using the existing fresh installation.
+    draft = (kit / "planning-workflows/runbooks/draft-implementation-plan.md").read_text(encoding="utf-8")
+    authoring = (kit / "agent-interface/reference/runbook-authoring-standard.md").read_text(encoding="utf-8")
+    for heading, planning, references in [
+        ("Verification And Additional Review", [draft, execute, review], [contract]),
+        ("Delegated Decisions And Escalation", [execute], [authoring]),
+    ]:
+        assert f"### {heading}\n" in coordination
+        target = "agent-task-coordination.md#" + heading.lower().replace(" ", "-")
+        for guide in planning:
+            assert f"](../../agent-interface/reference/{target})" in guide
+        for guide in references:
+            assert f"]({target})" in guide
+        assert f"](../reference/{target})" in runbook
     assert "never resends, edits records, deletes a claim or switches tool or recipient" in contract
     assert "does not\n   prove that the relay's `PATH` resolves the same helper" in runbook
     for section in ["Audience: hybrid", "## User-Facing Flow", "## Operator Notes", "## Execution Path", "## Stop Conditions", "## Evidence And Validation"]:
@@ -445,9 +459,18 @@ def test_commissioning_agent_is_primary_reviewer_across_installed_routes():
     assert "You are the primary reviewer" in flat["runbook"]
     assert "Another full technical review is not required for every task." in flat["execute"]
 
-    # Justified additional review stays available and is assessed by the commissioner.
-    assert "Add an independent reviewer when complexity or risk warrants it" in flat["execute"]
+    # Only discretionary reviews depend on a gap in the simplest reliable check.
+    assert "Keep all reviewers and independence requirements" in flat["coordination"]
+    assert "Prefer the simplest existing check" in flat["coordination"]
+    assert "material uncertainty that the reviewer can resolve" in flat["coordination"]
+    assert "no new form, reporting step or approval" in flat["coordination"]
+    assert "Keep acceptance pending while a required review or material question remains open" in flat["execute"]
     assert "assesses the additional reviewer's findings itself and still decides acceptance" in flat["execute"]
+
+    # A safety stop preserves recovery authority and incident duties.
+    assert "safety stop does not by itself require higher approval" in flat["coordination"]
+    assert "required incident notifications immediately" in flat["coordination"]
+    assert "Escalate before protection lapses" in flat["coordination"]
 
     # Authorship conflict: self-review is never called independent.
     assert "an agent checking its own implementation performs self-review and must call it that, never independent review" in flat["execute"]
