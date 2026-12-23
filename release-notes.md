@@ -1,6 +1,26 @@
-Last updated: 2026-12-21T15:56:01Z (UTC)
+Last updated: 2026-12-23T23:12:59Z (UTC)
 
 # Codeheart Operating Kit Release Notes
+
+## v0.1.48 Release Notes
+
+Use the simplest reliable check to verify a result. Automated checks can provide
+independent evidence. Ask for a discretionary reviewer only when a material
+uncertainty remains that the reviewer can resolve. Focus on that question and
+reuse valid evidence. Primary review, authorship safeguards and required
+independent reviews still apply.
+
+Assigned owners decide and recover within agreed limits. A failed check can
+require a safety stop without requiring higher approval. Escalate decisions
+outside the assignment, outstanding approvals and risks beyond authorized
+recovery. Urgent containment and incident notification still apply.
+
+### Impact And Adoption
+
+This instruction-only patch updates Agent Interface and Planning Workflows.
+No migration is needed. Upgrade with `upgrade --version 0.1.48 --yes`.
+The macOS universal and Windows x64 packs retain the unsigned, unnotarized
+internal/prototype distribution boundary with HTTPS and SHA-256 verification.
 
 ## v0.1.47 Release Notes
 
