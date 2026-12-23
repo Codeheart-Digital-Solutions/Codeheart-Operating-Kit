@@ -1,4 +1,4 @@
-Last updated: 2026-12-21T15:46:13Z (UTC)
+Last updated: 2026-12-23T23:10:21Z (UTC)
 
 # Review Planning Document
 
@@ -107,9 +107,10 @@ the same failure at substantially lower cost? Explain any material gap and ident
 independent review or other protection the governing decision still requires.
 
 The commissioning agent stays the primary reviewer of a planning document it commissioned and
-owns its acceptance. Add an independent review when the decision's risk, the commissioning
-agent's own authorship or a binding gate warrants it; use one at a meaningful coherent checkpoint
-and the same reviewer for focused correction follow-up. Self-review is never independent review. Broaden or replace the reviewer for material design/impact change,
+owns its acceptance. Apply the [additional review rule](../../agent-interface/reference/agent-task-coordination.md#verification-and-additional-review)
+at a meaningful checkpoint, including when the commissioning agent substantively authored the
+document. Keep the same reviewer for focused follow-up. Self-review is never independent review.
+Apply the same rule before broadening review or replacing a reviewer due to a material change,
 inadequate independence, reviewer limitation or unresolved concern. Do not restart unchanged
 review after every finding. Label optional improvements separately from material blockers; plain
 word choice, record duplication and ordinary in-scope refinement are not defects by themselves.

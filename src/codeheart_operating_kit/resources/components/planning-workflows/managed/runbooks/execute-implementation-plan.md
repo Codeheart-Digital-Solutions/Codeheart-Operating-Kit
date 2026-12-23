@@ -1,4 +1,4 @@
-Last updated: 2026-12-21T15:46:13Z (UTC)
+Last updated: 2026-12-23T23:10:21Z (UTC)
 
 # Execute Implementation Plan
 
@@ -180,7 +180,8 @@ plan/log change validates. Routine checkbox progress does not trigger a publicat
   it within delegated authority and amends the affected epic when its scope changes. An in-scope
   clarification stays in the existing assignment.
 - Return a material outcome, scope, dependency, cost or authority change to the delegated director
-  for plan amendment; involve the user only outside that mandate or at a genuinely enforced user gate.
+  for plan amendment. Apply [delegated decisions and escalation](../../agent-interface/reference/agent-task-coordination.md#delegated-decisions-and-escalation)
+  before seeking higher approval. Involve the user when the decision or confirmation belongs to them.
 - Keep necessary low-risk corrections inside the named epic. A separate routine repair uses
   `handle-routine-change.md` with a visible relationship, never as an escape from epic acceptance.
 - Preserve unrelated user work.
@@ -398,11 +399,11 @@ constraints.
 Apply the governing epic handoff when commissioning acceptance or an independent exercise.
 Point the reviewer to this section. A specialist reviewer can focus on the assigned question.
 
-Add an independent reviewer when complexity or risk warrants it, when the commissioning agent took
-a substantive part in the implementation, or when the user, assignment or a binding repository
-gate requires it. Another full technical review is not required for every task. An authorship
-conflict needs independent scrutiny: an agent checking its own implementation performs
-self-review and must call it that, never independent review. The commissioning agent assesses the
+Apply [verification and additional review](../../agent-interface/reference/agent-task-coordination.md#verification-and-additional-review).
+Keep required reviews and limit discretionary review to a specific question the agreed checks
+leave open. Another full technical review is not required for every task. In an
+authorship conflict, an agent checking its own implementation performs self-review and must
+call it that, never independent review. The commissioning agent assesses the
 additional reviewer's findings itself and still decides acceptance. Any tool can review another
 tool's work directly; reviewing needs no extra account, model, relay or chat. Choose a separate
 reviewer's model and reasoning from the user's or local approved choices, otherwise the
@@ -424,7 +425,7 @@ requires a consequential change to the plan.
 
 When a selected independent reviewer cannot be run, record why. The commissioning agent then
 performs the strongest practical review itself, and the record says that no independent review
-took place.
+took place. Keep acceptance pending while a required review or material question remains open.
 
 ## Execution Log
 
